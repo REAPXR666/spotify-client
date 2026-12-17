@@ -1,0 +1,25 @@
+{
+  "app": "Spot Downloader",
+  "version": "1.2.0",
+  "date": "2026-12-15",
+  "file": "Spot-Downloader-Setup-1.2.0.exe",
+  "url": "https://github.com/REAPXR666/spotify-client/releases/download/Releases/Spot-Downloader-Setup-1.2.0.exe",
+  "size": 180783922,
+  "sha256": "610ecee4e3bbb00f9d1ed19f111551123c7bef2d3d6b45c328a80810f881be0e",
+  "notes": {
+    "added": [
+      "Make playlists with AI: describe a mood or a DJ set and Claude picks the songs, then saves the playlist to your Spotify (uses your own Anthropic API key).",
+      "Create and edit playlists on your Spotify account, and choose whether each one is private, public or collaborative.",
+      "Recommended songs at the bottom of your playlists, picked from what you listen to most and what fits by key, BPM and energy.",
+      "Right-click menus on songs, playlists, albums and artists, like in Spotify: share links, go to album or artist, add to playlist, save to Liked Songs and more.",
+      "Mix order puts a playlist in an order where each song mixes into the next.",
+      "“Songs like this” opens a page of similar songs that you can save as a playlist.",
+      "An energy meter next to each song’s BPM and key."
+    ],
+    "changed": [
+      "You’ll be asked to reconnect Spotify once, to allow the new playlist and recommendation features.",
+      "Song rows now have a ⋯ button that opens the same menu as right-clicking."
+    ]
+  },
+  "history": []
+}
